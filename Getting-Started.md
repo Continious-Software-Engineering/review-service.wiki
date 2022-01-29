@@ -6,6 +6,7 @@
 ### Authenticating with Personal Access Token
 To use the GitHub Packages repository for downloading artifacts, update your _~/.m2/settings.xml_ file.
 If the file does not exist, simply create one. Replace USERNAME with your username and ACCESS_TOKEN with your Personal Access Token.
+This is necessary to resolve the maven dependencies.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
