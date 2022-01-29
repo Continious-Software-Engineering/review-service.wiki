@@ -1,1 +1,1 @@
-- [Getting Started] (https://github.com/Continious-Software-Engineering/review-service/wiki/Getting-Started)
+- [Getting Started](https://github.com/Continious-Software-Engineering/review-service/wiki/Getting-Started)
