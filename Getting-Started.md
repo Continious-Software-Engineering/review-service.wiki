@@ -1,4 +1,4 @@
-## Prerequesites
+## Prerequisites
 * Java 11
 * Maven
 
