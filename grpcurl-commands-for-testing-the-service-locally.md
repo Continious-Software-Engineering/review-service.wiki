@@ -20,5 +20,5 @@ $  grpcurl -d '{\"review_id\": \"1\"}' -plaintext localhost:9090 ReviewService.G
 ```
 ### Call UpdateReview
 ```sh
-$  grpcurl -d '{\"review_id\": \"1\", \"user_id\": \"1\", \"rating\": \"1\", \"description\": \"1\"}' -plaintext localhost:9090 ReviewService.AddReview
+$  grpcurl -d '{\"review_id\": \"1\", \"rating\": \"1\", \"description\": \"1\"}' -plaintext localhost:9090 ReviewService.UpdateReview
 ```
