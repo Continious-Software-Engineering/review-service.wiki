@@ -1,6 +1,7 @@
 ## Setup
-Download the [grpcurl binaries](https://github.com/fullstorydev/grpcurl/releases).
-Extract the zip and add grpcurl to path/system variables. 
+- Download the [grpcurl binaries](https://github.com/fullstorydev/grpcurl/releases).
+- Extract the zip and add grpcurl to path/system variables. 
+- Start the service locally (see here [Getting Started](https://github.com/Continious-Software-Engineering/review-service/wiki/Getting-Started)).
 
 ## Example Commands for Testing
 ### Call AddReview
