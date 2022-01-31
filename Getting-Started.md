@@ -55,3 +55,7 @@ $ cd review-service
 $ mvn clean install
 ```
 
+### Run Service
+```sh
+$ mvn spring-boot:run
+```
