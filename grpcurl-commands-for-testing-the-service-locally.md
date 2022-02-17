@@ -14,7 +14,7 @@ $  grpcurl -d '{\"product_id\": \"1\", \"user_id\": \"1\", \"rating\": \"1\", \"
 $  grpcurl -d '{\"product_id\": \"1\"}' -plaintext localhost:9090 ReviewService.GetReviews
 ```
 
-### Call GetReview
+### Call DeleteReview
 ```sh
-$  grpcurl -d '{\"review_id\": \"1\"}' -plaintext localhost:9090 ReviewService.GetReview
+$  grpcurl -d '{\"product_id\": \"1\"}' -plaintext localhost:9090 ReviewService.DeleteReview
 ```
